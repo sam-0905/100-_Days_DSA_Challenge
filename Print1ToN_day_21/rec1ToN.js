@@ -13,7 +13,7 @@ function print1ToN(n) {
 
 // Recursion  method
 // Time Complexity: O(n)
-// Space Complexity: O(1)
+// Space Complexity: O(n)
 
 function print(n){
     if(n === 0) return;
