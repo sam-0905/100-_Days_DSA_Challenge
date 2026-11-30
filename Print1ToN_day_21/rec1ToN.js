@@ -11,3 +11,12 @@ function print1ToN(n) {
 
 
 
+// Recursion  method
+// Time Complexity: O(n)
+// Space Complexity: O(1)
+
+function print(n){
+    if(n === 0) return;
+    console.log(n);
+    print(n - 1);
+}
