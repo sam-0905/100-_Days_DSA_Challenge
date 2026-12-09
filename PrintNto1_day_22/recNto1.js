@@ -8,4 +8,13 @@ for(let i = n; i>= 1; i--){
 
 
 
+// Recursive method
+// Time Complexity: O(n)
+// Space Complexity: O(n)
 
+function printNto1(n){
+    if(n > x) return;
+    console.log(n);
+    n = n+ 1
+    printNto1(n);
+}
