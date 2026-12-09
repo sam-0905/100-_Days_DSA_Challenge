@@ -18,3 +18,15 @@ function printNto1(n){
     n = n+ 1
     printNto1(n);
 }
+
+
+// recursive before call 
+
+// Time Complexity: O(n)
+// Space Complexity: O(n)
+
+function printNto1Before(n){
+    if(n == 0) return;
+    console.log(n);
+    printNto1Before(n-1);
+}
